@@ -1,0 +1,190 @@
+body {
+    background-color: greenyellow;
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: black;
+    font-size: 70px;
+}
+
+h2 {
+    color: black;
+    font-size: 50px;
+    margin-top: 0;
+}
+
+/* Changed '.' to '#' and stacked items vertically */
+#task-container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    max-width: 500px;
+    margin: 0 auto; /* Centers the white box on the page */
+}
+
+/* Removed default browser indentation */
+#task-list {
+    padding: 0;
+    width: 100%;
+}
+
+/* Changed '.' to '#' */
+#task-list li {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 25px;
+    list-style-type: none;
+}
+
+button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.09);
+}
+
+input[type="text"] {
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    width: 200px;
+}
+.task-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.task-actions button {
+    margin-top: 0; /* Overrides the global button margin */
+    font-size: 16px;
+}
+
+.edit-btn {
+    background-color: orange;
+    color: black;
+}
+
+.edit-btn:hover {
+    background-color: yellow;
+}
+
+.delete-btn {
+    background-color: red;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: maroon;
+}
+#enable-notifications-btn {
+    background-color: #6c757d;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+#enable-notifications-btn.alerts-on {
+    background-color: #28a745;
+}
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.input-group button {
+    margin-top: 0;
+}
+
+input[type="datetime-local"] {
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-family: inherit;
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.deadline-badge {
+    font-size: 14px;
+    margin-top: 4px;
+    font-weight: bold;
+}
+
+/* Escalating Warning Colors */
+.warn-safe {
+    border-left: 6px solid #28a745;
+}
+
+.warn-soon {
+    background-color: #fff3cd;
+    border-left: 6px solid #ffc107;
+}
+
+.warn-urgent {
+    background-color: #ffe5d0;
+    border-left: 6px solid #fd7e14;
+}
+
+.warn-overdue {
+    background-color: #f8d7da;
+    border-left: 6px solid #dc3545;
+    animation: pulse-warning 1.5s infinite;
+}
+
+@keyframes pulse-warning {
+    0% { background-color: #f8d7da; }
+    50% { background-color: #f1aeb5; }
+    100% { background-color: #f8d7da; }
+}
+
+.task-info input {
+    margin-bottom: 5px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.save-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #218838;
+}
+
+.cancel-btn {
+    background-color: #6c757d;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background-color: #5a6268;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#007bff">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <title>bsTasks</title>
+</head>
+<body>
+    <h1>Welcome to bsTasks&trade;!</h1>
+    <div id="task-container">
+        <h2>Task List</h2>
+        <button id="enable-notifications-btn">🔔 Enable Deadline Alerts</button>
+        
+        <ul id="task-list"></ul>
+        
+        <div class="input-group">
+            <input type="text" id="new-task-input" placeholder="Enter a new task here!">
+            <input type="datetime-local" id="task-deadline">
+            <button id="add-task-button">Add Task</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(() => console.log('Service Worker registered!'))
+                    .catch((err) => console.error('Service Worker failed:', err));
+            });
+        }
+    </script>
+</body>
+</html>
